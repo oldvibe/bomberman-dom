@@ -58,7 +58,7 @@ function startMainTimer(room) {
   room.intervalId = setInterval(() => {
     broadcastRoomState(room);
     room.mainTimeLeft--;
-    if (room.mainTimeLeft <= 0) {
+    if (room.players.length === 4 || room.mainTimeLeft <= 0) {
       // if (room.players.length === 1) {
       //   room.mainTimeLeft = 20
       //   broadcastRoomState(room);
